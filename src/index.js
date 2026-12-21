@@ -68,8 +68,8 @@ async function callPunch(token) {
 
 async function executePunch(controller, env) {
   const cron = controller.cron;
-  const isMorning = cron === "30 23 * * *";
-  const isAfternoon = cron === "30 9 * * *";
+  const isMorning = cron === "30 2 * * *";
+  const isAfternoon = cron === "30 12 * * *";
   if (!isMorning && !isAfternoon) {
     log("ignored-unrecognized-cron", { cron });
     return;
